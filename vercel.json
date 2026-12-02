@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build && mkdir -p dist && cp *.html dist/ && cp -r assets media licencas dist/",
+  "outputDirectory": "dist",
+  "installCommand": "npm ci"
+}
